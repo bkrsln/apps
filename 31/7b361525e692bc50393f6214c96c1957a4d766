@@ -1,0 +1,37 @@
+AGENTS.md
+  s_df04d54b3ef20f::t_0599a40c20fcd5 1-29
+CLAUDE.md
+  s_df04d54b3ef20f::t_0bca5499bb6399 1
+README.md
+  s_df04d54b3ef20f::t_fd148e96dea89e 1-3
+_config.yml
+  s_df04d54b3ef20f::t_a33ad1366c89eb 1-6
+cleanscore/privacy.md
+  s_d6c65519e9bb00::t_36b6cf3097d30b 1-122
+index.md
+  s_df04d54b3ef20f::t_a5eb6145caa0de 1-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "317b361525e692bc50393f6214c96c1957a4d766",
+  "prompts": {},
+  "sessions": {
+    "s_d6c65519e9bb00": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e59e9abd-370b-490f-a06c-71ce64c71de9",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "bkrsln <bekirarslan@outlook.com>"
+    },
+    "s_df04d54b3ef20f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "21a92c94-f578-4cd6-b018-6b58d5027f0b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "bkrsln <bekirarslan@outlook.com>"
+    }
+  }
+}
