@@ -1,0 +1,27 @@
+dailyquran/privacy.md
+  s_5346bceec23fc3::t_8952b39db905ce 1-155
+dailyquran/index.md
+  s_5346bceec23fc3::t_eeebf3968619a1 1-31
+dailyquran/terms.md
+  s_5346bceec23fc3::t_861ea76f8dd9f6 1-75
+AGENTS.md
+  s_5346bceec23fc3::t_8715fb4a2d6081 11,13
+index.md
+  s_5346bceec23fc3::t_8c8ccbf31550cc 11-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5da872c55d0d07146542f44454f9206e7a21c442",
+  "prompts": {},
+  "sessions": {
+    "s_5346bceec23fc3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4017f64b-bed2-4d93-bf96-79f43d3bbacd",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "bkrsln <bekirarslan@outlook.com>"
+    }
+  }
+}
