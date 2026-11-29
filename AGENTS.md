@@ -8,7 +8,9 @@ Public legal and support pages for the user's apps, served by GitHub Pages from 
 | Path | Use |
 |---|---|
 | `index.md` | Landing page listing every app and its pages |
+| `<app>/index.md` | App homepage (when needed), `permalink: /<app>/` |
 | `<app>/privacy.md` | Privacy policy, front matter `permalink: /<app>/privacy/` |
+| `<app>/terms.md` | Terms of use (when needed), `permalink: /<app>/terms/` |
 | `<app>/support.md` | Support page (when an app needs one), `permalink: /<app>/support/` |
 | `_config.yml` | Jekyll config; agent files are excluded from the site |
 
