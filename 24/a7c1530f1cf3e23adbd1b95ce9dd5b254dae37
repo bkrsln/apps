@@ -1,0 +1,23 @@
+dailyquran/index.md
+  s_d5a3c3bfac5010::t_16615a8b6e48b3 11,26
+dailyquran/privacy.md
+  s_d5a3c3bfac5010::t_6a993d496a32c6 7,33-36,63,85,111-114,141
+dailyquran/terms.md
+  s_d5a3c3bfac5010::t_17d292ef8ce55a 7,20-21,44,57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "24a7c1530f1cf3e23adbd1b95ce9dd5b254dae37",
+  "prompts": {},
+  "sessions": {
+    "s_d5a3c3bfac5010": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fd09010b-e697-4641-b37c-1381610ff746",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "bkrsln <bekirarslan@outlook.com>"
+    }
+  }
+}
