@@ -4,7 +4,7 @@ permalink: /dailyquran/terms/
 ---
 # DailyQuran Terms of Use
 
-Last updated: 29 November 2026
+Last updated: 9 December 2026
 
 These terms apply to the DailyQuran iOS app, developed by Bekir Arslan, an individual developer. By using the app
 you agree to them. Contact: hello@bekirarslan.com
@@ -17,8 +17,8 @@ also applies.
 
 ## Recitations
 
-The recitation audio belongs to its respective reciters and rights holders and is provided by Quran Foundation
-(quranicaudio.com). The app streams it from their servers and does not claim any rights to it. Downloads are for
+The recitation audio belongs to its respective reciters and rights holders and is provided through
+[mp3quran.net](https://mp3quran.net). The app streams it from their servers and does not claim any rights to it. Downloads are for
 personal listening inside the app only. Reciters or recordings may be added, changed or removed at any time,
 including at the request of a rights holder.
 
@@ -41,7 +41,7 @@ We may update the app and these terms. The current version is always on this pag
 
 # DailyQuran Kullanım Koşulları
 
-Son güncelleme: 29 Kasım 2026
+Son güncelleme: 9 Aralık 2026
 
 Bu koşullar, bireysel geliştirici Bekir Arslan tarafından geliştirilen DailyQuran iOS uygulaması için geçerlidir.
 Uygulamayı kullanarak bunları kabul etmiş olursunuz. İletişim: hello@bekirarslan.com
@@ -54,7 +54,7 @@ de geçerlidir.
 
 ## Tilavetler
 
-Tilavet sesleri ilgili okuyuculara ve hak sahiplerine aittir; Quran Foundation (quranicaudio.com) tarafından
+Tilavet sesleri ilgili okuyuculara ve hak sahiplerine aittir; [mp3quran.net](https://mp3quran.net) üzerinden
 sağlanır. Uygulama bunları onların sunucularından çalar ve üzerlerinde hak iddia etmez. İndirmeler yalnızca
 uygulama içinde kişisel dinleme içindir. Okuyucular veya kayıtlar, hak sahibinin talebi dahil, her zaman eklenebilir,
 değiştirilebilir veya kaldırılabilir.

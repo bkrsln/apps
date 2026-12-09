@@ -4,7 +4,7 @@ permalink: /dailyquran/privacy/
 ---
 # DailyQuran Privacy Policy
 
-Last updated: 29 November 2026
+Last updated: 9 December 2026
 
 DailyQuran is a Quran listening app developed by Bekir Arslan, an individual developer. This policy explains what
 happens to your data when you use the app. Contact: hello@bekirarslan.com
@@ -30,9 +30,10 @@ The daily reminder is a local notification scheduled on your device. No reminder
 
 ## Audio
 
-Recitations are streamed, and downloaded when you ask for offline listening, directly from Quran Foundation's
-audio servers (quranicaudio.com). To deliver the audio, those servers receive your IP address and the file being
-requested. Quran Foundation's own privacy policy applies to those requests.
+Recitations are streamed, and downloaded when you ask for offline listening, directly from the servers of
+[mp3quran.net](https://mp3quran.net), which are delivered through the Cloudflare CDN. To deliver the audio,
+mp3quran.net and Cloudflare receive your IP address and the file being requested. The
+[mp3quran.net privacy policy](https://www.mp3quran.net/eng/privacy) applies to those requests.
 
 ## Data sent to our server
 
@@ -59,7 +60,7 @@ you send. We use this only to fix and improve the app. See Apple's TestFlight te
 ## Third parties
 
 - **Apple:** distributes the app (App Store, TestFlight), syncs your data through iCloud, processes donations.
-- **Quran Foundation (quranicaudio.com):** serves the recitation audio.
+- **mp3quran.net (Cloudflare CDN):** serves the recitation audio.
 - **Railway:** hosts our catalog server.
 
 ## Children
@@ -81,7 +82,7 @@ If this policy changes, the new version will be published on this page with a ne
 
 # DailyQuran Gizlilik Politikası
 
-Son güncelleme: 29 Kasım 2026
+Son güncelleme: 9 Aralık 2026
 
 DailyQuran, bireysel geliştirici Bekir Arslan tarafından geliştirilen bir Kur'an dinleme uygulamasıdır. Bu metin,
 uygulamayı kullandığınızda verilerinize ne olduğunu anlatır. İletişim: hello@bekirarslan.com
@@ -107,9 +108,10 @@ Günlük hatırlatma cihazınızda kurulan yerel bir bildirimdir; hatırlatma ve
 
 ## Ses
 
-Tilavetler doğrudan Quran Foundation'ın ses sunucularından (quranicaudio.com) akış olarak çalınır, çevrimdışı
-dinleme için isterseniz indirilir. Sesi gönderebilmek için bu sunucular IP adresinizi ve istenen dosyayı alır. Bu
-istekler için Quran Foundation'ın kendi gizlilik politikası geçerlidir.
+Tilavetler doğrudan [mp3quran.net](https://mp3quran.net) sunucularından akış olarak çalınır, çevrimdışı dinleme
+için isterseniz indirilir; sunucular Cloudflare CDN üzerinden hizmet verir. Sesi gönderebilmek için mp3quran.net ve
+Cloudflare IP adresinizi ve istenen dosyayı alır. Bu istekler için
+[mp3quran.net gizlilik politikası](https://www.mp3quran.net/tr/privacy) geçerlidir.
 
 ## Sunucumuza gönderilen veriler
 
@@ -136,7 +138,7 @@ Ayrıntılar Apple'ın TestFlight koşullarındadır.
 ## Üçüncü taraflar
 
 - **Apple:** uygulamayı dağıtır (App Store, TestFlight), verilerinizi iCloud ile senkronlar, bağışları işler.
-- **Quran Foundation (quranicaudio.com):** tilavet seslerini sunar.
+- **mp3quran.net (Cloudflare CDN):** tilavet seslerini sunar.
 - **Railway:** katalog sunucumuzu barındırır.
 
 ## Çocuklar
