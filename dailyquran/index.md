@@ -1,31 +1,13 @@
 ---
-title: DailyQuran
+title: Semina
 permalink: /dailyquran/
+sitemap: false
 ---
-# DailyQuran
+<meta http-equiv="refresh" content="0; url=/apps/semina/">
+<link rel="canonical" href="https://bkrsln.github.io/apps/semina/">
 
-DailyQuran is an iOS app that helps you build a daily habit of listening to the Quran. It plays Arabic recitations
-by well-known reciters, keeps your place in a full reading (hatim), and shows your daily goal, streak and listening
-history. It is free, has no ads and no account. An optional one-time donation is the only payment in the app.
+# Semina
 
-Recitation audio is provided by [mp3quran.net](https://mp3quran.net).
+DailyQuran is now called Semina. This page has moved: [/apps/semina/](/apps/semina/)
 
-Developed by Bekir Arslan. Contact: hello@bekirarslan.com
-
-- [Privacy Policy](privacy/)
-- [Terms of Use](terms/)
-
----
-
-# DailyQuran
-
-DailyQuran, günlük Kur'an dinleme alışkanlığı kazanmanıza yardım eden bir iOS uygulamasıdır. Tanınmış okuyuculardan
-Arapça tilavet çalar, hatimde kaldığınız yeri tutar; günlük hedefinizi, serinizi ve dinleme geçmişinizi gösterir.
-Ücretsizdir; reklam ve hesap yoktur. Uygulamadaki tek ödeme isteğe bağlı, tek seferlik bağıştır.
-
-Tilavet sesleri [mp3quran.net](https://mp3quran.net) tarafından sağlanır.
-
-Geliştirici: Bekir Arslan. İletişim: hello@bekirarslan.com
-
-- [Gizlilik Politikası](privacy/)
-- [Kullanım Koşulları](terms/)
+DailyQuran artık Semina adını taşıyor. Bu sayfa taşındı: [/apps/semina/](/apps/semina/)

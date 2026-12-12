@@ -9,8 +9,8 @@ Privacy policies and support pages for my apps. Contact: hello@bekirarslan.com
 
 - [Privacy Policy](cleanscore/privacy/)
 
-## DailyQuran
+## Semina
 
-- [Home](dailyquran/)
-- [Privacy Policy](dailyquran/privacy/)
-- [Terms of Use](dailyquran/terms/)
+- [Home](semina/)
+- [Privacy Policy](semina/privacy/)
+- [Terms of Use](semina/terms/)
