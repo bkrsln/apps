@@ -1,0 +1,31 @@
+dailyquran/index.md
+  s_99132ae36f24b8::t_dc8e14b3ce48cb 2,4,6-7,9,11,13
+dailyquran/privacy.md
+  s_99132ae36f24b8::t_ca0211cd18e0f2 2,4,6-7,9,11,13
+dailyquran/terms.md
+  s_99132ae36f24b8::t_da8b7efef4fcd9 2,4,6-7,9,11,13
+index.md
+  s_99132ae36f24b8::t_3f83dd5a555661 12,14-16
+semina/index.md
+  s_99132ae36f24b8::t_3d403c3d15293e 1-31
+semina/privacy.md
+  s_99132ae36f24b8::t_379731f8e6b284 1-161
+semina/terms.md
+  s_99132ae36f24b8::t_72960cfb56ac9f 1-75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "08831442626507a76d6801960dc7e1d9c2ffcfb7",
+  "prompts": {},
+  "sessions": {
+    "s_99132ae36f24b8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "17060aca-00f2-492e-a8ff-9bf7ede7ddeb",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "bkrsln <bekirarslan@outlook.com>"
+    }
+  }
+}
