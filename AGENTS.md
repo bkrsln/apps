@@ -22,7 +22,7 @@ Public legal and support pages for the user's apps, served by GitHub Pages from 
 - A page describes the app's real behavior. When an app adds an SDK, analytics, accounts, notifications or any new
   data flow, update its privacy page (and the "Last updated" date) before that build ships.
 - Everything here is public: no secrets, phone numbers, internal notes or unpublished product plans.
-- Commit and push only with the user's approval. Git identity: `bkrsln <bekirarslan@outlook.com>`.
+- Commit and push only with the user's approval. This is deliberately stricter than the workspace rule (which allows plain pushes to personal `bkrsln/*` repos without approval): every push to this public repo needs the user's approval.
 - After a push, check the page: `curl -sI https://bkrsln.github.io/apps/<app>/privacy/` returns 200.
 
 ## Adding an app
