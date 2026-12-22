@@ -1,0 +1,19 @@
+AGENTS.md
+  s_c9563f1341303d::t_3b3ea2337367e6 25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "74b83d1b3785d6907ae2747d7055316579bfa40b",
+  "prompts": {},
+  "sessions": {
+    "s_c9563f1341303d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4df61917-470c-4e9e-b98c-abc9f06e7703",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "bkrsln <bekirarslan@outlook.com>"
+    }
+  }
+}
