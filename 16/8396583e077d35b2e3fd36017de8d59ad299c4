@@ -1,0 +1,19 @@
+semina/privacy.md
+  s_1fef8cb698e528::t_1c1134dd56ebbd 7,17-22,26,31-32,34-66,70-74,89-91,103-104,114-117,127,137-141,145,150-181,183-184,188-191,196,206-208,221-222,232-235
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "168396583e077d35b2e3fd36017de8d59ad299c4",
+  "prompts": {},
+  "sessions": {
+    "s_1fef8cb698e528": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "10fa24af-ff46-49a4-b68a-2c7fc95aaa28",
+        "model": "unknown"
+      },
+      "human_author": "bkrsln <bekirarslan@outlook.com>"
+    }
+  }
+}
