@@ -9,8 +9,6 @@ Last updated: 27 December 2026
 Semina is a Quran listening app developed by Bekir Arslan, an individual developer. This policy explains what
 happens to your data when you use the app. Contact: hello@bekirarslan.com
 
-Semina was previously named DailyQuran; this policy also applies to versions released under that name.
-
 ## Summary
 
 - No account, no sign-in, no ads.
@@ -128,8 +126,6 @@ Son güncelleme: 27 Aralık 2026
 
 Semina, bireysel geliştirici Bekir Arslan tarafından geliştirilen bir Kur'an dinleme uygulamasıdır. Bu metin,
 uygulamayı kullandığınızda verilerinize ne olduğunu anlatır. İletişim: hello@bekirarslan.com
-
-Semina'nın önceki adı DailyQuran'dı; bu politika o adla yayınlanan sürümler için de geçerlidir.
 
 ## Özet
 
